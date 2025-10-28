@@ -1,0 +1,3 @@
+It seems that I am unable to retrieve any stock data for the ticker symbol **1199.HK** from Yahoo Finance for the specified periods. This could be due to various reasons, such as the stock being delisted, the symbol being incorrect, or simply no available data within those date ranges.
+
+To proceed, do you have a different ticker in mind or would you like to explore other aspects of this particular stock? Alternatively, I can assist you with general market analysis or information on broader sector trends.
